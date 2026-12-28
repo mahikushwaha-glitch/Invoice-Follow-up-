@@ -1,0 +1,6 @@
+{
+  "name": "ByteForce — Small supplier invoice-to-follow-up workflow",
+  "description": "Small suppliers may track invoices, deliveries and payments in separate tools. Unpaid or disputed orders can be missed when follow-ups are done manually.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
